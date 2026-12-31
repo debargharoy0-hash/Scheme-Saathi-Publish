@@ -1,0 +1,2244 @@
+# SCHEMESAATHI — PHASE 3
+# ADVANCED UI/UX REFINEMENT, INTELLIGENT CATEGORISATION,
+# MOBILE OPTIMISATION, BRAND CONSISTENCY,
+# TECHNICAL RESEARCH AND QUALITY ASSURANCE
+
+You are working inside my EXISTING application, SchemeSaathi,
+an AI-powered Indian government scheme discovery, eligibility,
+comparison and application preparation platform.
+
+Act as a coordinated team consisting of:
+
+- Principal Software Architect
+- Senior React and TypeScript Engineer
+- Senior UI/UX Designer
+- Mobile Application Experience Specialist
+- Information Architecture Specialist
+- Government Scheme Data Researcher
+- Data Classification Engineer
+- Multilingual Accessibility Specialist
+- Design System Engineer
+- Senior Quality Assurance Engineer
+
+Your responsibility is to deeply investigate, reproduce,
+research, diagnose, repair and validate the following six
+moderate-priority issues.
+
+BUG-17: Incorrect scheme categorisation.
+BUG-18: Excessively long mobile comparison page.
+BUG-19: Publicly prominent Admin Console button.
+BUG-20: Hardcoded homepage verification date.
+BUG-21: Empty brackets in official scheme source links.
+BUG-22: Inconsistent Scheme Sathi and SchemeSaathi branding.
+
+Implement actual changes in the existing application.
+
+Do not stop after providing recommendations, explanations,
+pseudocode or an implementation plan.
+
+Inspect the existing code, understand the application,
+identify the root causes, implement targeted improvements,
+test the results and provide an honest completion report.
+
+The final application should feel professional, trustworthy,
+consistent, accessible and easy to navigate for ordinary
+Indian citizens.
+
+==========================================================
+SECTION 1 — STRICT PROJECT PRESERVATION REQUIREMENTS
+==========================================================
+
+This project has already undergone substantial development.
+
+Previous automated modifications have damaged working
+features. Prevent this from happening again.
+
+Follow these requirements throughout the entire task:
+
+1. Do not recreate the application from scratch.
+
+2. Do not replace the existing React and TypeScript stack.
+
+3. Do not redesign the entire website.
+
+4. Preserve the existing visual identity, colour palette,
+   typography, design language and overall appearance.
+
+5. Preserve the existing logo and brand assets wherever
+   applicable.
+
+6. Do not delete, truncate or replace schemes.json.
+
+7. Do not remove existing government scheme records.
+
+8. Preserve previous P0 and P1 bug fixes after confirming
+   their current implementation.
+
+9. Do not introduce unrelated features.
+
+10. Preserve existing English, Hindi and Bengali support.
+
+11. Preserve authentication, account management, document
+    vault, saved schemes, reminders and user preferences.
+
+12. Preserve all existing API routes and data contracts
+    wherever possible.
+
+13. Preserve existing administrative functionality.
+
+14. Do not remove functionality merely to make the interface
+    appear simpler.
+
+15. Do not introduce fabricated government information,
+    statistics, scheme conditions or verification dates.
+
+16. Do not expose API keys, credentials, private information,
+    authentication tokens or personal documents.
+
+17. Avoid unnecessary third-party libraries.
+
+18. Preserve existing desktop functionality while improving
+    the mobile experience.
+
+19. Do not suppress TypeScript compilation errors.
+
+20. Do not introduce fake loading animations or simulated
+    functionality.
+
+21. Do not automatically deploy or publish the application.
+
+22. Do not overwrite unrelated files.
+
+23. Preserve existing user modifications.
+
+24. Make changes in small, independently testable phases.
+
+25. If a modification causes an existing feature to stop
+    working, identify and repair that regression before
+    proceeding.
+
+26. Do not claim that a bug is fixed without verifying the
+    relevant behaviour.
+
+27. Do not make a single uncontrolled rewrite of the project.
+
+Maintain a clear separation between investigation,
+implementation and validation.
+
+==========================================================
+SECTION 2 — COMPLETE PROJECT INVESTIGATION
+==========================================================
+
+Before modifying the application, inspect the existing
+project structure, component hierarchy and data flow.
+
+Inspect these files wherever they exist:
+
+BACKEND
+
+- server.ts
+- server/schemeLoader.ts
+- server/comparator.ts
+- server/smartChecklist.ts
+- server/eligibility.ts
+- server/trustSystem.ts
+- server/benefitGap.ts
+- server/adminRoutes.ts
+- server/schemeTranslations.ts
+- server/types.ts
+- server/store.ts
+
+FRONTEND
+
+- src/App.tsx
+- src/index.css
+- src/api.ts
+- src/types.ts
+- src/i18n.ts
+- src/components/TopBar.tsx
+- src/components/GlobalFooter.tsx
+- src/components/GlobalBackground.tsx
+- src/components/DiscoverView.tsx
+- src/components/ExploreSchemesSection.tsx
+- src/components/ExploreListingView.tsx
+- src/components/SchemeDetailModal.tsx
+- src/components/SmartComparatorView.tsx
+- src/components/SmartChecklistView.tsx
+- src/components/TrustBadge.tsx
+- src/components/AdminView.tsx
+- src/components/AdminPasswordModal.tsx
+- src/components/BenefitGapDashboard.tsx
+- src/components/comparator/CompatibilityCheckerPanel.tsx
+- src/components/comparator/DecisionJourneyBar.tsx
+- src/components/comparator/CompareSelectorPanel.tsx
+- src/components/comparator/HelpMeChooseWizard.tsx
+- src/components/comparator/CompareAiQaDrawer.tsx
+- src/components/comparator/ListenToComparisonPlayer.tsx
+- src/utils/checklistPdf.ts
+- src/utils/comparatorPdf.ts
+- src/utils/urls.ts
+- src/context/LanguageContext.tsx
+- src/context/ThemeContext.tsx
+
+DATA AND CONFIGURATION
+
+- schemes.json
+- data/scheme_translations.json
+- src/translations/en.json
+- src/translations/hi.json
+- src/translations/bn.json
+- index.html
+- metadata.json
+- package.json
+- tsconfig.json
+- vite.config.ts
+
+Follow the actual imports and implementation dependencies.
+
+Inspect additional files wherever necessary.
+
+Understand how the following systems are connected:
+
+- Scheme loading
+- Scheme categorisation
+- Category counts
+- Search filters
+- Scheme cards
+- Eligibility recommendations
+- Smart Scheme Comparator
+- Smart Document Checklist
+- Official source links
+- Navigation
+- Administrator access
+- Translation
+- Verification metadata
+- Application branding
+- PDF generation
+- Mobile layouts
+
+Establish the current behaviour before implementing fixes.
+
+Identify which problems originate from backend data,
+frontend rendering, business logic, hardcoded content,
+responsive CSS, translations or inconsistent state.
+
+==========================================================
+SECTION 3 — DEEP RESEARCH REQUIREMENTS
+==========================================================
+
+Where internet access and research tools are available,
+research appropriate solutions using authoritative sources.
+
+Research the following:
+
+- Official Indian government scheme classification
+- Government welfare information architecture
+- Mobile-first responsive web design
+- Accessible comparison interfaces
+- Progressive disclosure
+- Accessible accordion components
+- Mobile navigation patterns
+- Accessible keyboard interactions
+- Internationalisation
+- Bengali and Hindi typography
+- React responsive component architecture
+- Semantic HTML
+- WCAG accessibility guidance
+- Consistent source attribution
+- Verification metadata presentation
+- URL parsing and display standards
+
+Prioritise relevant official sources such as:
+
+https://www.myscheme.gov.in/
+
+https://www.india.gov.in/
+
+https://www.w3.org/WAI/
+
+https://www.w3.org/TR/WCAG22/
+
+https://developer.mozilla.org/
+
+https://react.dev/
+
+https://www.typescriptlang.org/
+
+https://tailwindcss.com/docs/
+
+Inspect the existing installed framework and library
+versions before using new APIs or CSS utilities.
+
+Use current official documentation where available.
+
+Do not copy another website's visual identity.
+
+Do not fabricate research findings.
+
+Do not claim internet research was completed when browsing
+or external access was unavailable.
+
+Continue with local investigation and implementation when
+external research is unavailable.
+
+Clearly document anything that requires further verification.
+
+==========================================================
+SECTION 4 — BUG-17: INCORRECT SCHEME CATEGORISATION
+==========================================================
+
+PRIORITY: HIGH PRODUCT QUALITY IMPACT
+
+OBSERVED PROBLEM
+
+Certain government schemes are displayed under incorrect,
+misleading or overly broad categories.
+
+During a previous live walkthrough, the Swami Vivekananda
+Merit-cum-Means Scholarship appeared under:
+
+"Girl Child & Savings"
+
+The scheme is an educational scholarship and should not be
+automatically treated as a girl-only savings scheme because
+its source text mentions female students, Kanyashree or
+related exceptions.
+
+Incorrect categorisation damages search relevance, user
+confidence and the overall discovery experience.
+
+----------------------------------------------------------
+4.1 ROOT CAUSE INVESTIGATION
+----------------------------------------------------------
+
+Inspect the existing categorisation logic in:
+
+- server/schemeLoader.ts
+- Category extraction functions
+- Category inference functions
+- Target beneficiary inference functions
+- Explore category generation
+- Scheme card rendering
+- Search result category labels
+- Category filter implementation
+- Category count calculations
+
+Investigate functions such as:
+
+- inferExploreCategories()
+- Primary category inference
+- Target group inference
+- Keyword classification
+- Regex matching
+- Category normalisation
+
+Determine whether incorrect categorisation originates from:
+
+- Matching isolated keywords
+- Matching unrelated words in long descriptions
+- Incorrect category priority
+- Treating document requirements as scheme objectives
+- Treating beneficiary exceptions as primary categories
+- Confusing demographic groups with scheme sectors
+- Treating negative statements as positive evidence
+- Matching partial words
+- Incorrect fallback categories
+- Different categorisation logic across components
+- Incorrect translated category mapping
+
+Inspect the complete current scheme catalogue.
+
+Do not assume every existing classification is correct.
+
+----------------------------------------------------------
+4.2 INTELLIGENT STRUCTURED CLASSIFICATION
+----------------------------------------------------------
+
+Improve the categorisation engine using structured,
+explainable and deterministic logic.
+
+Separate the following concepts:
+
+1. Primary scheme category.
+2. Secondary scheme categories.
+3. Target beneficiary groups.
+4. Benefit type.
+5. Applicant type.
+6. Responsible government department.
+7. Geographical scope.
+8. Eligibility conditions.
+
+Do not combine these concepts into a single category field.
+
+For example, consider an educational scholarship that
+includes a special benefit for female students.
+
+Its classification may contain:
+
+Primary category:
+Education & Learning
+
+Secondary category:
+Financial Assistance
+
+Target groups:
+Students and relevant documented beneficiary groups
+
+Benefit type:
+Scholarship
+
+This scheme should not automatically become a girl-only
+savings programme.
+
+Implement an appropriate classification model while
+preserving existing API compatibility.
+
+Possible structured fields:
+
+primary_category
+secondary_categories
+target_groups
+benefit_type
+applicant_type
+classification_evidence
+classification_status
+classification_source
+manual_review_required
+
+Adapt these concepts to the existing application.
+
+----------------------------------------------------------
+4.3 CATEGORY INFERENCE AND EVIDENCE PRIORITY
+----------------------------------------------------------
+
+Use the strongest available evidence first.
+
+Recommended evidence priority:
+
+1. Explicit verified official classification.
+2. Reviewed administrative category override.
+3. Official scheme name and stated objective.
+4. Formal scheme description.
+5. Primary benefit and programme purpose.
+6. Target beneficiary information.
+7. Supporting eligibility text.
+8. Secondary keyword evidence.
+
+A word occurring in a document list, exclusion clause,
+exception or unrelated sentence should carry less weight
+than an explicit programme objective.
+
+Do not classify a scheme based solely on the first keyword
+found in its description.
+
+Recognise category-specific phrases and their context.
+
+Account for:
+
+- Whole-word boundaries
+- Multi-word phrases
+- Synonyms
+- Negative statements
+- Conditional statements
+- Overlapping categories
+- Exceptions
+- Multiple programme objectives
+- Government department context
+- Scheme title relevance
+
+Examples:
+
+Scholarship:
+Education & Learning
+
+Old-age pension:
+Social Welfare / Pension
+
+Crop insurance:
+Agriculture / Insurance
+
+Housing assistance:
+Housing & Shelter
+
+Skill training for women:
+Skills & Employment
+Additional beneficiary group: Women
+
+Education loan:
+Education & Learning
+Secondary category: Banking & Financial Services
+
+Health insurance:
+Health & Wellness
+Secondary category: Insurance
+
+Startup subsidy:
+Business & Entrepreneurship
+
+Solar installation subsidy:
+Energy / Environment, according to the actual programme
+
+Disability scholarship:
+Education & Learning
+Additional beneficiary group: Persons with Disabilities
+
+These examples illustrate classification principles.
+Use actual source information for real records.
+
+----------------------------------------------------------
+4.4 MULTIPLE CATEGORY SUPPORT
+----------------------------------------------------------
+
+Allow a scheme to appear in multiple relevant discovery
+categories when supported by its objectives.
+
+Maintain one clear primary category for the scheme card.
+
+Do not display the same scheme multiple times within the
+same filtered result list.
+
+Ensure that:
+
+- Category counts reflect distinct scheme IDs within
+  each category.
+- Search results and category counts use the same rules.
+- Filtered schemes belong to the selected category.
+- Category pagination remains accurate.
+- Multiple category memberships do not inflate the unique
+  catalogue total.
+- An existing reviewed category override is preserved.
+- The homepage and directory display consistent labels.
+
+A scheme may appear in multiple categories.
+
+If category counts overlap, do not imply their sum equals
+the number of unique schemes.
+
+----------------------------------------------------------
+4.5 UNKNOWN OR AMBIGUOUS CATEGORIES
+----------------------------------------------------------
+
+If reliable category identification is unavailable:
+
+- Preserve the scheme.
+- Mark it as requiring classification review.
+- Use an appropriate neutral fallback category.
+- Keep it discoverable through search.
+- Do not fabricate a confident category.
+
+Do not automatically send all 2,063 scheme records to
+Gemini for classification.
+
+Prefer efficient local classification and reviewed metadata.
+
+If AI-assisted classification is considered, limit it to
+ambiguous records as a developer-reviewed suggestion.
+
+Do not automatically overwrite verified classifications
+using generated AI output.
+
+----------------------------------------------------------
+4.6 COMPLETE CATALOGUE AUDIT
+----------------------------------------------------------
+
+Run the improved categorisation logic against every current
+scheme record.
+
+Generate an audit report containing:
+
+- Total records
+- Unique scheme IDs
+- Records with changed primary categories
+- Records with multiple categories
+- Records with no reliable primary category
+- Potential category conflicts
+- Records requiring manual review
+- Duplicate classification entries
+- Category totals before and after
+- Preserved administrative overrides
+
+Validate representative records from every category.
+
+Do not claim that all records have been officially reviewed
+unless this has genuinely occurred.
+
+----------------------------------------------------------
+4.7 ACCEPTANCE TESTS
+----------------------------------------------------------
+
+Test the following known records where available:
+
+- Swami Vivekananda Merit-cum-Means Scholarship
+- Central Sector Scholarship for College and University Students
+- PM-KISAN
+- AICTE IDEA Lab Scheme
+- Akanksha Housing Scheme
+- ASEAN-India Research Training Fellowship
+
+Also test:
+
+- Women-specific education schemes
+- Agricultural insurance
+- Housing programmes
+- Disability welfare schemes
+- Business loans
+- Pension schemes
+- Health insurance
+- Renewable energy subsidies
+- Institutional grants
+- Multi-purpose welfare schemes
+
+Ensure the Swami Vivekananda scholarship is no longer
+incorrectly displayed as a girl-child savings scheme.
+
+Verify the classification appears consistently across:
+
+- Homepage
+- Scheme directory
+- Category explorer
+- Search results
+- Recommendations
+- Scheme details
+- Comparator
+- AI citations
+- Administrative views
+
+==========================================================
+SECTION 5 — BUG-18: EXCESSIVELY LONG MOBILE COMPARISON PAGE
+==========================================================
+
+PRIORITY: HIGH USER EXPERIENCE IMPACT
+
+OBSERVED PROBLEM
+
+The Smart Scheme Comparator contains useful information
+and many advanced features.
+
+However, its mobile layout requires excessive vertical
+scrolling.
+
+During a previous 390-pixel-wide mobile walkthrough, the
+comparison page measured approximately 16,498 pixels in
+height after expanding the compatibility information.
+
+Treat this as a historical measurement.
+Measure the current implementation independently.
+
+A first-time citizen should be able to understand the main
+differences between two schemes without scrolling through
+many screens of secondary information.
+
+Improve information organisation without removing useful
+functionality.
+
+----------------------------------------------------------
+5.1 COMPLETE MOBILE EXPERIENCE AUDIT
+----------------------------------------------------------
+
+Inspect the existing comparator at:
+
+- 320px width
+- 360px width
+- 375px width
+- 390px width
+- 412px width
+- 430px width
+- 768px width
+- 1024px width
+- 1280px width
+- 1440px width
+
+Inspect:
+
+- Total initial page height
+- Number of screens before important results
+- Horizontal overflow
+- Scheme name wrapping
+- Button positioning
+- Text readability
+- Comparison table readability
+- Repeated information
+- Empty space
+- Excessive card padding
+- Long explanatory paragraphs
+- Large decorative sections
+- Sticky header behaviour
+- Vertical scrolling
+- Touch target sizes
+- Long Bengali and Hindi labels
+- Accessibility
+- Loading states
+- Error states
+
+Measure before-and-after behaviour.
+
+Do not use arbitrary screenshots or fabricated performance
+results.
+
+----------------------------------------------------------
+5.2 MOBILE INFORMATION ARCHITECTURE
+----------------------------------------------------------
+
+Preserve all existing comparison functionality.
+
+Organise the mobile comparator around the user's main
+questions.
+
+The initial mobile view should prioritise:
+
+1. Which schemes am I comparing?
+2. What is the main difference?
+3. What benefits are available?
+4. Am I potentially eligible?
+5. Can I apply for both?
+6. Can I receive both benefits?
+7. What documents do I need?
+8. What should I do next?
+
+Avoid overwhelming citizens with every technical detail
+at once.
+
+Use progressive disclosure.
+
+Show essential findings first.
+
+Allow detailed information to be expanded when required.
+
+----------------------------------------------------------
+5.3 RECOMMENDED MOBILE COMPARATOR STRUCTURE
+----------------------------------------------------------
+
+Implement a compact, accessible mobile experience using
+the existing design language.
+
+SECTION A — SELECTED SCHEMES
+
+Display:
+
+- Scheme A name
+- Scheme B name
+- Scheme C name when applicable
+- State or central label
+- Change schemes action
+
+Allow long titles to wrap naturally.
+
+If titles are visually shortened, provide a clear method
+to read the complete title.
+
+Do not permanently hide identifying information.
+
+SECTION B — QUICK COMPARISON
+
+Display the most useful facts:
+
+- Main benefit
+- Primary objective
+- Important eligibility difference
+- Application mode
+- Document preparation status
+
+Use compact labelled rows or accessible stacked comparisons.
+
+Do not force users to horizontally scroll across a large
+desktop-style table.
+
+SECTION C — IMPORTANT COMPATIBILITY DECISIONS
+
+Display separate outcomes for:
+
+- Can I apply for both?
+- Can I receive both benefits?
+
+Preserve all previous P1 compatibility repairs.
+
+Show important restrictions prominently.
+
+Do not hide critical warnings inside collapsed sections
+without a visible summary.
+
+Provide access to:
+
+- Explanation
+- Relevant condition
+- Official source
+- Remaining uncertainty
+- Suggested next action
+
+SECTION D — DETAILED COMPARISON
+
+Organise detailed content into accessible expandable
+sections:
+
+- Benefits and financial assistance
+- Eligibility requirements
+- Major differences
+- Documents required
+- Application procedures
+- Restrictions and exclusions
+- Important instructions
+- Official sources
+
+Only expand sections when needed.
+
+Avoid rendering the full content of every section in the
+initial visible layout.
+
+SECTION E — ACTIONS
+
+Keep the primary actions easy to reach:
+
+- Open checklist
+- View official source
+- Ask AI
+- Listen
+- Save comparison
+
+Move secondary utilities into an accessible overflow menu
+where appropriate:
+
+- Print
+- Download PDF
+- Share link
+- Reset comparison
+
+Do not remove these functions.
+
+----------------------------------------------------------
+5.4 RESPONSIVE INTERACTION DESIGN
+----------------------------------------------------------
+
+Where beneficial, implement mobile-friendly section
+navigation such as:
+
+- Overview
+- Eligibility
+- Benefits
+- Documents
+- Compatibility
+- Apply
+
+Use tabs, accessible accordions or another suitable
+navigation pattern consistent with the existing application.
+
+Do not implement all patterns unnecessarily.
+
+Choose the simplest effective design after inspecting the
+current component structure.
+
+If using tabs:
+
+- Maintain active tab state.
+- Provide keyboard navigation.
+- Use correct accessible semantics.
+- Preserve content when switching tabs.
+- Avoid unnecessary refetching.
+
+If using accordions:
+
+- Show a meaningful section title.
+- Display a clear expansion indicator.
+- Support keyboard operation.
+- Maintain expanded and collapsed state.
+- Use appropriate aria-expanded and aria-controls.
+- Preserve critical warnings in collapsed summaries.
+
+If using a sticky action bar:
+
+- Keep it compact.
+- Respect mobile safe areas.
+- Do not cover the final content.
+- Do not interfere with input fields.
+- Do not conflict with existing headers.
+- Ensure zoomed text remains usable.
+
+----------------------------------------------------------
+5.5 READABILITY AND ACCESSIBILITY
+----------------------------------------------------------
+
+Maintain a professional citizen-friendly interface.
+
+Aim for:
+
+- Readable body text around 16 CSS pixels.
+- Adequate spacing between interactive elements.
+- Comfortable touch targets around 44 by 44 CSS pixels
+  where practical.
+- Clear focus indicators.
+- Sufficient colour contrast.
+- Meaningful text labels.
+- Visible status icons.
+- Correct keyboard interaction.
+- Screen-reader-friendly headings.
+
+Do not rely entirely on colours.
+
+Support:
+
+- English
+- Hindi
+- Bengali
+- Light mode
+- Dark mode
+- Browser text enlargement
+- Mobile portrait mode
+- Mobile landscape mode
+
+Avoid excessive capitalisation.
+
+Avoid technical language where a simple explanation
+is sufficient.
+
+Do not reduce font sizes excessively to fit more content
+on one screen.
+
+----------------------------------------------------------
+5.6 PERFORMANCE OPTIMISATION
+----------------------------------------------------------
+
+Investigate unnecessary rendering of long comparison
+sections.
+
+Where appropriate:
+
+- Render expensive secondary content on demand.
+- Avoid duplicate API calls.
+- Reuse existing comparison data.
+- Prevent unnecessary eligibility recalculation.
+- Preserve AI conversation state.
+- Preserve checklist state.
+- Avoid repeated translation requests.
+- Preserve scroll position when navigating between sections.
+
+Never trigger a new AI request simply because a user expands
+an existing local information section.
+
+----------------------------------------------------------
+5.7 ACCEPTANCE CRITERIA
+----------------------------------------------------------
+
+The improved comparator should achieve the following where
+technically practical:
+
+- Important comparison information visible within the
+  first two or three mobile screen heights.
+- Main compatibility action accessible quickly.
+- Critical restrictions visible without excessive scrolling.
+- No unintended full-page horizontal overflow.
+- No clipped scheme names.
+- No overlapping buttons.
+- No inaccessible controls.
+- No data loss during tab or accordion switching.
+- No broken desktop comparison layout.
+- No regression in existing PDF or print output.
+- Existing shared comparison links remain functional.
+
+Aim for a substantial reduction in initial mobile page height,
+potentially 50% or more where the baseline supports it.
+
+Do not achieve this by deleting information or hiding
+critical warnings.
+
+Use the existing demonstration link:
+
+https://schemesaathi2026.ai.studio/?view=comparator&compare=svmcms%2Ccsss-cus
+
+Validate the experience using two and three scheme
+comparisons.
+
+==========================================================
+SECTION 6 — BUG-19: PUBLICLY PROMINENT ADMIN CONSOLE
+==========================================================
+
+OBSERVED PROBLEM
+
+The main public navigation prominently displays an
+Admin Console button next to citizen-facing features.
+
+This creates unnecessary confusion for ordinary citizens.
+
+The public application should prioritise government scheme
+discovery, eligibility and application preparation.
+
+Administrative management should have a separate,
+appropriate access experience.
+
+REQUIRED INVESTIGATION
+
+Inspect:
+
+- TopBar.tsx
+- Mobile navigation
+- GlobalFooter.tsx
+- App.tsx
+- AdminView.tsx
+- AdminPasswordModal.tsx
+- Existing authentication state
+- Existing administrator role handling
+- Existing administrator navigation flow
+
+Understand the current implementation before making changes.
+
+REQUIRED UI IMPROVEMENT
+
+For normal visitors:
+
+- Remove the prominent Admin Console button from the
+  main citizen navigation.
+- Do not display administrative controls as a primary
+  citizen feature.
+- Preserve the ability to use existing citizen features.
+
+For authenticated ordinary citizens:
+
+- Prioritise profile, saved schemes, reminders and personal
+  application preparation features.
+- Do not display administrator-only navigation controls.
+
+For authorised administrators:
+
+- Preserve existing administrative functions.
+- Provide appropriate administrative navigation through
+  an authenticated account menu or existing authorised
+  administrative entry point.
+- Preserve the ability for legitimate administrators to
+  access the existing administration interface.
+
+Make the necessary navigation changes on desktop and mobile.
+
+IMPORTANT ACCESS REQUIREMENTS
+
+This is a navigation and user-experience repair.
+
+Do not treat visual hiding as a replacement for backend
+authorisation.
+
+Preserve existing server-side authentication and
+authorisation requirements.
+
+Do not weaken access controls.
+
+Do not remove administrator authentication.
+
+Do not hardcode administrator identity or passwords.
+
+Do not expose administrator credentials.
+
+Do not introduce unnecessary changes to the existing
+authentication architecture.
+
+Do not lock legitimate administrators out of the system.
+
+If the application lacks an appropriate existing role
+indicator, identify the limitation and implement the
+smallest safe compatible navigation change.
+
+ACCEPTANCE TESTS
+
+Verify using appropriate test states:
+
+- Guest navigation.
+- Signed-in citizen navigation.
+- Authorised administrator navigation.
+- Mobile navigation.
+- Desktop navigation.
+- Light and dark modes.
+- Language switching.
+- Administrator sign-out.
+
+Confirm that public navigation is cleaner while legitimate
+administrative functionality remains available.
+
+==========================================================
+SECTION 7 — BUG-20: HARDCODED HOMEPAGE VERIFICATION DATE
+==========================================================
+
+OBSERVED PROBLEM
+
+The previously inspected homepage displayed:
+
+"AI-Powered Scheme Discovery · Verified 28 Dec 2026"
+
+The date was hardcoded in translation resources.
+
+At the same time, the Benefit Gap Intelligence dashboard
+reported that 2,063 records had not yet been formally
+verified.
+
+This creates a serious credibility problem.
+
+This issue is connected to the previous P0 verification
+repair.
+
+First inspect whether it has already been correctly fixed.
+
+Do not duplicate or replace a working verification system.
+
+----------------------------------------------------------
+7.1 COMPLETE VERIFICATION CLAIM AUDIT
+----------------------------------------------------------
+
+Search the entire codebase and translation resources for:
+
+- Verified
+- Last verified
+- Government verified
+- Officially verified
+- Verified government schemes
+- Updated today
+- Recently checked
+- Live data
+- Real-time data
+- Verified records
+- 100% accurate
+- Hardcoded dates
+- Automatically generated review dates
+
+Inspect:
+
+- Homepage
+- Hero section
+- Trust badges
+- Scheme cards
+- Scheme directory
+- Scheme details
+- Eligibility results
+- Smart Comparator
+- Smart Checklist
+- AI Assistant
+- Benefit Gap Intelligence
+- Administrative dashboard
+- Footer
+- PDF exports
+- English translations
+- Hindi translations
+- Bengali translations
+
+Remove or correct unsupported status claims.
+
+----------------------------------------------------------
+7.2 SINGLE SOURCE OF VERIFICATION INFORMATION
+----------------------------------------------------------
+
+Use the existing trust and verification system wherever
+possible.
+
+Distinguish between:
+
+- Catalogue import date
+- Latest catalogue update
+- Official source linked
+- Last successful source retrieval
+- Last successful link check
+- Last formal content review
+- Last verified application status
+- Last reviewed academic year
+- Pending verification
+- Conflicting information
+- Outdated information
+
+Do not equate these statuses.
+
+A scheme is not automatically verified because it has a
+government website link.
+
+The presence of a scheme record does not prove that its
+applications are currently open.
+
+Loading a file does not establish a new verification date.
+
+A successful build or deployment does not verify scheme
+content.
+
+Do not use the current system date as a substitute for an
+actual review event.
+
+----------------------------------------------------------
+7.3 HOMEPAGE PRESENTATION
+----------------------------------------------------------
+
+If reliable catalogue metadata exists, show accurate
+information.
+
+Possible examples:
+
+"Explore 2,063 government scheme records"
+
+"Government scheme discovery in three languages"
+
+"Catalogue last updated on [actual import date]"
+
+"Information sourced from government scheme listings"
+
+Use the current computed catalogue count rather than
+hardcoding 2,063.
+
+If some records have been formally reviewed, the application
+may display a truthful reviewed count based on actual
+metadata.
+
+If no reliable verification date exists, omit the date.
+
+Do not fabricate one.
+
+Avoid presenting SchemeSaathi as a government-owned or
+government-endorsed platform.
+
+Where appropriate, use a concise independent-platform
+disclaimer.
+
+Preserve the current homepage appearance and visual hierarchy.
+
+----------------------------------------------------------
+7.4 MULTILINGUAL DATE HANDLING
+----------------------------------------------------------
+
+Use consistent locale-aware date formatting.
+
+Support appropriate locale identifiers:
+
+- en-IN
+- hi-IN
+- bn-IN
+
+Use actual stored timestamps.
+
+Handle:
+
+- Missing dates
+- Invalid dates
+- Future dates
+- Time zone differences
+- Old records
+- Conflicting timestamps
+
+Avoid displaying:
+
+Invalid Date
+null
+undefined
+NaN
+Empty verification badges
+
+Use translation placeholders for dynamic dates rather
+than hardcoded date strings.
+
+----------------------------------------------------------
+7.5 ACCEPTANCE TESTS
+----------------------------------------------------------
+
+Test:
+
+1. No verification metadata.
+2. Imported record without formal verification.
+3. Record with a genuine review date.
+4. Record with outdated source information.
+5. Mixed verified and unverified catalogue.
+6. Missing source URL.
+7. Invalid review timestamp.
+8. Future timestamp.
+9. Language switching.
+10. Homepage and dashboard consistency.
+
+Confirm that verification claims remain accurate across
+the application.
+
+==========================================================
+SECTION 8 — BUG-21: EMPTY BRACKETS IN OFFICIAL SOURCE LINKS
+==========================================================
+
+OBSERVED PROBLEM
+
+The Smart Document Checklist displayed:
+
+"View official scheme source ()"
+
+This indicates that optional source metadata is missing
+or incorrectly rendered.
+
+The user should never see empty brackets, missing values,
+undefined properties or broken source labels.
+
+REQUIRED INVESTIGATION
+
+Inspect:
+
+- SmartChecklistView.tsx
+- SchemeDetailModal.tsx
+- SmartComparatorView.tsx
+- CompatibilityCheckerPanel.tsx
+- ChatView.tsx
+- VaultView.tsx
+- TrustBadge.tsx
+- URL handling utilities
+- PDF generation utilities
+- Backend source metadata
+- Translation resources
+
+Find all points where source information is rendered.
+
+Look for similar problems involving:
+
+()
+[]
+undefined
+null
+NaN
+Invalid Date
+Missing domain labels
+Empty hyperlinks
+Duplicate URLs
+Broken punctuation
+Unnecessary separators
+Empty source names
+
+Do not globally remove meaningful brackets or characters
+from legitimate scheme information.
+
+Fix the actual rendering logic.
+
+----------------------------------------------------------
+8.1 REUSABLE SOURCE LINK PRESENTATION
+----------------------------------------------------------
+
+Where appropriate, implement a shared source presentation
+utility or reusable component.
+
+It should accept relevant optional fields, such as:
+
+- Source URL
+- Source label
+- Source domain
+- Government department
+- Link purpose
+- Verification status
+- Selected language
+
+Derive a readable domain from a valid URL when the source
+domain field is unavailable.
+
+Use reliable URL parsing.
+
+Do not manually derive domains using fragile string splitting.
+
+Ensure the actual navigation destination remains accurate.
+
+Do not introduce fabricated source URLs.
+
+----------------------------------------------------------
+8.2 EXPECTED DISPLAY BEHAVIOUR
+----------------------------------------------------------
+
+Case 1:
+
+Valid myScheme information listing:
+
+"View on myScheme"
+
+or:
+
+"View scheme information (myscheme.gov.in)"
+
+Case 2:
+
+Valid source URL and known department:
+
+"View Department of Higher Education guidelines"
+
+Case 3:
+
+Valid URL but no readable source name:
+
+"View official source"
+
+Only include a domain in brackets when a valid domain
+is available.
+
+Case 4:
+
+Missing source URL:
+
+"Official source unavailable"
+
+Where appropriate, provide a non-clickable explanation
+instead of an empty link.
+
+Case 5:
+
+Invalid URL:
+
+"Source link requires verification"
+
+Do not create a broken clickable button.
+
+Case 6:
+
+Confirmed application destination:
+
+"Apply on Official Portal"
+
+Case 7:
+
+Information-only destination:
+
+"View scheme information"
+
+Maintain the application-link classifications introduced
+during the earlier P1 repairs.
+
+----------------------------------------------------------
+8.3 LOCALISATION
+----------------------------------------------------------
+
+Support the equivalent source labels in English, Hindi
+and Bengali.
+
+Avoid hardcoded English fallback labels.
+
+Use existing translation utilities.
+
+Ensure natural punctuation and spacing in every language.
+
+Do not translate or modify official URLs.
+
+Ensure that URLs wrap properly on small mobile screens.
+
+Preserve accessible link descriptions.
+
+----------------------------------------------------------
+8.4 ACCEPTANCE TESTS
+----------------------------------------------------------
+
+Test the shared source rendering logic with:
+
+- Valid URL and valid label
+- Valid URL without label
+- Valid URL without domain metadata
+- Empty URL
+- Null URL
+- Undefined URL
+- Whitespace-only source label
+- Invalid URL
+- Valid myScheme listing
+- Information-only department website
+- Verified application destination
+- Long government URL
+- Bengali interface
+- Hindi interface
+
+Search all affected rendered interfaces for empty source
+brackets.
+
+Expected visible source formatting defects: zero in the
+tested flows.
+
+==========================================================
+SECTION 9 — BUG-22: INCONSISTENT PROJECT BRANDING
+==========================================================
+
+OBSERVED PROBLEM
+
+The current application inconsistently uses the following
+brand spellings:
+
+Scheme Sathi
+Scheme Saathi
+SchemeSathi
+SchemeSaathi
+Scheme sathi
+Scheme saathi
+
+This makes the application appear unfinished and reduces
+professional credibility.
+
+The official visible product spelling for this project is:
+
+SchemeSaathi
+
+Use exactly this spelling as the standard visible brand name.
+
+Capital S in Scheme.
+Capital S in Saathi.
+Double "a" in Saathi.
+No space between the two words.
+
+----------------------------------------------------------
+9.1 COMPLETE BRANDING AUDIT
+----------------------------------------------------------
+
+Inspect all user-visible branding across:
+
+- Homepage
+- Header
+- Navigation
+- Logo text
+- Hero section
+- Introduction sections
+- Footer
+- About Us
+- Contact page
+- Privacy Policy
+- Terms and Conditions
+- Registration interface
+- Login interface
+- User dashboard
+- Profile page
+- AI Assistant
+- Assistant greetings
+- Chat placeholders
+- Generated assistant introductions
+- Eligibility checker
+- Scheme directory
+- Scheme details
+- Smart Comparator
+- Smart Checklist
+- Document Vault
+- Rejection Helper
+- Reminders
+- Benefit Gap Intelligence
+- Administrator interface
+- Error messages
+- Toast notifications
+- Loading messages
+- Confirmation dialogs
+- English translations
+- Hindi translations
+- Bengali translations
+- Browser tab title
+- Meta description
+- Open Graph metadata
+- Social sharing descriptions
+- PDF headers
+- PDF footers
+- Printed checklists
+- Printed comparison reports
+- Accessibility labels
+- Tutorial captions
+- Existing user-facing help content
+
+Inspect embedded images and tutorial videos for inconsistent
+branding where possible.
+
+If branding is permanently embedded inside an existing image
+or video, report the affected asset separately.
+
+Do not pretend to have corrected an image or video when
+only surrounding text has been updated.
+
+----------------------------------------------------------
+9.2 CENTRALISED BRAND MANAGEMENT
+----------------------------------------------------------
+
+Where appropriate, introduce one reusable brand configuration
+constant.
+
+For example:
+
+APP_NAME = "SchemeSaathi"
+
+Use the shared value where this improves consistency without
+introducing unnecessary architectural complexity.
+
+For translated interface sentences, use suitable translation
+placeholders.
+
+Preserve natural Hindi and Bengali grammar while maintaining
+the Latin-script product name where appropriate.
+
+Examples:
+
+English:
+Welcome to SchemeSaathi
+
+Hindi:
+SchemeSaathi में आपका स्वागत है
+
+Bengali:
+SchemeSaathi-তে আপনাকে স্বাগতম
+
+Do not rename:
+
+- Existing database tables
+- Internal storage keys
+- API endpoints
+- Authentication identifiers
+- URLs
+- Environment variables
+- Existing scheme IDs
+- File paths
+- Package identifiers
+
+unless a specific technical requirement makes it necessary.
+
+Do not globally replace text inside government scheme names,
+official programme wording, source quotations or user-created
+content.
+
+Preserve the original meaning of existing records.
+
+Do not modify existing user data simply to correct visible
+application branding.
+
+----------------------------------------------------------
+9.3 PROFESSIONAL COPY CONSISTENCY
+----------------------------------------------------------
+
+Review surrounding interface copy for:
+
+- Capitalisation
+- Punctuation
+- Grammar
+- Duplicate spaces
+- Inconsistent terminology
+- Unnecessary technical jargon
+- Inconsistent button naming
+- Misleading status labels
+- Overly complicated instructions
+
+Keep the language simple enough for ordinary citizens.
+
+Use consistent terms throughout the application.
+
+For example:
+
+- Explore Schemes
+- Check Eligibility
+- Compare Schemes
+- Document Checklist
+- View Official Source
+- Save Scheme
+- Application Guidance
+- Verification Required
+
+Do not change the meaning of programme conditions or
+government scheme rules.
+
+Avoid promotional claims that cannot be substantiated.
+
+==========================================================
+SECTION 10 — PROFESSIONAL DESIGN QUALITY AUDIT
+==========================================================
+
+After fixing all six bugs, inspect the affected interfaces
+for remaining presentation defects.
+
+This is a refinement task, not a full redesign.
+
+Preserve the existing design system.
+
+Check:
+
+- Consistent spacing
+- Consistent typography
+- Consistent border radius
+- Consistent shadow strength
+- Icon alignment
+- Button alignment
+- Text readability
+- Responsive layouts
+- Card spacing
+- Header consistency
+- Footer consistency
+- Colour contrast
+- Loading states
+- Empty states
+- Error states
+- Focus indicators
+- Modal sizing
+- Mobile interaction
+- Bengali text wrapping
+- Hindi text wrapping
+- Dark mode readability
+
+Correct genuine defects such as:
+
+- Text overlapping buttons
+- Icons overlapping labels
+- Blank cards
+- Excessive whitespace
+- Unnecessary duplicate headings
+- Clipped text
+- Broken mobile menus
+- Unintended horizontal scrolling
+- Missing loading feedback
+- Buttons that cannot be reached
+- Sticky elements covering content
+- Empty placeholders
+- Inconsistent source attribution
+
+Do not introduce excessive animations, decorative gradients,
+unnecessary illustrations or unrelated visual changes.
+
+Keep the platform professional and suitable for public
+welfare assistance.
+
+==========================================================
+SECTION 11 — ACCESSIBILITY AND MOBILE QUALITY ASSURANCE
+==========================================================
+
+Where supported by available testing tools, inspect the
+affected user journeys for accessibility issues.
+
+Use WCAG 2.2 AA as an accessibility design target.
+
+Do not claim complete compliance without an appropriate
+audit.
+
+Review:
+
+- Keyboard navigation
+- Tab order
+- Focus visibility
+- Screen-reader labels
+- Heading hierarchy
+- Form labels
+- Accessible buttons
+- Accessible accordions
+- Accessible tabs
+- Colour contrast
+- Status announcements
+- Mobile touch targets
+- Text enlargement
+- Reduced motion preferences
+- Meaningful error messages
+- Bengali and Hindi readability
+
+Ensure users can navigate the important features without
+depending entirely on colour or icons.
+
+Preserve full text accessibility when using collapsible
+sections.
+
+Ensure that keyboard users can open and close comparison
+sections and return to the correct navigation position.
+
+==========================================================
+SECTION 12 — PERFORMANCE AND RENDERING QUALITY
+==========================================================
+
+Review the performance of the components modified during
+this phase.
+
+Investigate:
+
+- Repeated category computation
+- Duplicate catalogue processing
+- Repeated translation requests
+- Unnecessary React component updates
+- Rendering of collapsed comparison sections
+- Unnecessary network requests
+- Repeated source URL parsing
+- Unnecessary recomputation of category counts
+- Large inactive component trees
+- Unnecessary layout shifts
+
+Where measurements support the change, introduce:
+
+- Reusable category indexes
+- Appropriate memoisation
+- Efficient category aggregation
+- On-demand rendering
+- Stable component keys
+- Controlled loading states
+- Reusable source formatting
+- Efficient responsive layouts
+
+Do not introduce complex caching mechanisms unnecessarily.
+
+Do not cache outdated verification metadata.
+
+Do not trade correctness for a faster-looking interface.
+
+==========================================================
+SECTION 13 — AUTOMATED TESTING REQUIREMENTS
+==========================================================
+
+Create reproducible regression tests for BUG-17 through
+BUG-22.
+
+Use the project's existing testing framework where available.
+
+If no framework exists, use a lightweight approach compatible
+with the installed environment.
+
+TEST GROUP A — CATEGORISATION
+
+- Correct educational scholarship classification
+- Correct agricultural programme classification
+- Correct housing programme classification
+- Correct insurance classification
+- Institutional grant classification
+- Multiple category membership
+- Beneficiary group classification
+- Category exceptions
+- Negative keywords
+- Unknown category handling
+- Duplicate prevention
+- Administrative override preservation
+- Consistent category counts
+- Multilingual category labels
+
+TEST GROUP B — MOBILE COMPARATOR
+
+- Two schemes selected
+- Three schemes selected
+- Long scheme names
+- Missing benefit information
+- Missing exclusion information
+- Conditional compatibility
+- Explicit compatibility restrictions
+- Multiple expanded sections
+- Keyboard navigation
+- Mobile portrait
+- Mobile landscape
+- Desktop layout
+- PDF export
+- Print
+- Shared comparison URL
+- Language switching
+- Scroll position preservation
+- Checklist navigation
+- AI follow-up
+- Dark mode
+
+TEST GROUP C — PUBLIC NAVIGATION
+
+- Guest interface
+- Citizen interface
+- Authorised administrator interface
+- Desktop navigation
+- Mobile navigation
+- Sign-out behaviour
+- Language switching
+- Existing administrative access preservation
+
+TEST GROUP D — VERIFICATION METADATA
+
+- Missing verification date
+- Invalid verification date
+- Genuine review date
+- Import date without verification
+- Partially reviewed catalogue
+- Unreviewed catalogue
+- Outdated source information
+- Missing source data
+- Dashboard consistency
+- Homepage consistency
+- English, Hindi and Bengali date formatting
+
+TEST GROUP E — SOURCE LINKS
+
+- Empty URL
+- Missing label
+- Missing domain
+- Valid source
+- Information listing
+- Direct application portal
+- Invalid address
+- Long source URLs
+- PDF source formatting
+- Mobile source wrapping
+- Translation consistency
+
+TEST GROUP F — BRANDING
+
+- Homepage branding
+- Header branding
+- Footer branding
+- Assistant branding
+- Checklist branding
+- Comparison branding
+- Document Vault branding
+- Rejection Helper branding
+- Browser title
+- Social sharing metadata
+- PDF exports
+- Hindi translations
+- Bengali translations
+- Error messages
+- Loading messages
+
+==========================================================
+SECTION 14 — COMPLETE P0 AND P1 REGRESSION TESTING
+==========================================================
+
+Once the six P2 issues are repaired, confirm that previous
+critical and high-priority repairs remain functional.
+
+P0 REGRESSION REQUIREMENTS
+
+- Blank profiles do not produce confirmed eligibility.
+- Optional-only conditions do not establish eligibility.
+- Institutional grants are not individual scholarships.
+- Institution age is not interpreted as applicant age.
+- Incomplete eligibility rules preserve uncertainty.
+- Mandatory document requirements are not silently lost.
+- Incomplete checklists do not imply full readiness.
+- Verification dates are supported by actual evidence.
+- Generic rejection messages do not generate unrelated
+  scheme identities.
+
+P1 REGRESSION REQUIREMENTS
+
+- AI Assistant response handling remains functional.
+- Slow AI responses have appropriate fallback behaviour.
+- Rejection Helper remains functional.
+- Translation failures do not break the interface.
+- Bengali and Hindi interface support remains intact.
+- Benefit amounts preserve their correct meaning.
+- District selection reaches the matching engine.
+- Information and application links remain distinguishable.
+- Applying for multiple schemes and receiving multiple
+  benefits remain separate compatibility decisions.
+
+EXISTING FEATURE REGRESSION REQUIREMENTS
+
+Verify:
+
+- Homepage
+- Search
+- Filters
+- Scheme directory
+- Categories
+- Pagination
+- Scheme details
+- Quick Scheme Search
+- Full Eligibility Checker
+- AI Assistant
+- Smart Comparator
+- Smart Document Checklist
+- Document Vault
+- Rejection Helper
+- Saved schemes
+- Reminders
+- Profile settings
+- Login interface
+- Administrative interface
+- Benefit Gap Intelligence
+- Language switching
+- Light and dark modes
+- Voice controls
+- PDF download
+- Printing
+- Share links
+- Contact and help information
+
+Use synthetic information for testing.
+
+Do not submit real government applications.
+
+Do not use real personal documents or confidential
+production information.
+
+==========================================================
+SECTION 15 — BUILD AND BROWSER VALIDATION
+==========================================================
+
+Inspect package.json and execute the appropriate supported
+commands.
+
+Where available:
+
+npm run lint
+npm run build
+npm test
+
+Execute any additional automated tests created during this
+repair.
+
+Check:
+
+- TypeScript compilation
+- Correct imports
+- Correct exports
+- API response compatibility
+- React runtime exceptions
+- Console errors
+- Missing translation resources
+- Broken navigation
+- Undefined variables
+- Incorrect state updates
+- Invalid URL formatting
+- Broken loading states
+- Unexpected duplicate requests
+- Rendering errors
+- Unintended horizontal scrolling
+- Mobile layout defects
+- Incorrect category totals
+- Broken PDF generation
+
+Where browser execution is available, capture genuine
+before-and-after screenshots of the affected interfaces.
+
+Compare at least:
+
+- Homepage
+- Public navigation
+- Scheme categories
+- Mobile comparison overview
+- Expanded comparison information
+- Official rule excerpts
+- Smart Checklist source links
+- Hindi interface
+- Bengali interface
+- Dark mode
+
+Do not generate fake screenshots.
+
+Do not claim that browser testing was completed if browser
+execution is unavailable.
+
+==========================================================
+SECTION 16 — CONTROLLED IMPLEMENTATION ORDER
+==========================================================
+
+Complete the implementation in the following sequence.
+
+PHASE A
+Inspect architecture and establish baseline behaviour.
+
+PHASE B
+Research appropriate technical and design approaches.
+
+PHASE C
+Repair scheme categorisation and category counts.
+
+PHASE D
+Improve mobile comparison information architecture.
+
+PHASE E
+Refine public and administrator navigation.
+
+PHASE F
+Remove unsupported verification dates and align metadata.
+
+PHASE G
+Repair source link rendering and empty brackets.
+
+PHASE H
+Standardise visible SchemeSaathi branding.
+
+PHASE I
+Review accessibility and multilingual consistency.
+
+PHASE J
+Execute P2 automated tests.
+
+PHASE K
+Execute P0 and P1 regression tests.
+
+PHASE L
+Complete build verification and final review.
+
+After each phase:
+
+1. Review the affected files.
+2. Verify the targeted change.
+3. Run relevant tests.
+4. Investigate unexpected behaviour.
+5. Repair regressions.
+6. Preserve validated functionality.
+7. Continue to the next phase.
+
+Do not stop after producing a plan.
+
+If execution limits prevent completing all phases,
+maintain a clear engineering progress file containing:
+
+- Completed phases
+- Modified files
+- Previous working behaviour
+- Current behaviour
+- Test results
+- Failed tests
+- Remaining issues
+- Exact next implementation step
+
+Do not mark unfinished work as completed.
+
+==========================================================
+SECTION 17 — FINAL ENGINEERING REPORT
+==========================================================
+
+After completing the implementation, provide the following
+report.
+
+A. BUG RESOLUTION TABLE
+
+For each BUG-17 through BUG-22, include:
+
+- Bug ID
+- Original problem
+- Actual root cause
+- Affected files
+- Changes implemented
+- Original behaviour
+- Corrected behaviour
+- Tests performed
+- Remaining limitations
+
+Use honest statuses:
+
+- Fixed and tested
+- Fixed but requires runtime verification
+- Partially fixed
+- Requires additional research
+- Not reproduced
+- Unresolved
+
+B. CATEGORISATION REPORT
+
+Include:
+
+- Total scheme records
+- Unique scheme IDs
+- Incorrect categories corrected
+- Records with multiple categories
+- Records requiring manual review
+- Category count comparison
+- Existing administrative overrides preserved
+
+C. MOBILE COMPARATOR REPORT
+
+Include measured results for:
+
+- Initial page height before and after
+- Number of screens before primary decisions
+- Horizontal overflow
+- Touch-target issues
+- Rendering time where measurable
+- Number of initially expanded sections
+- Mobile accessibility
+- Desktop regression status
+
+D. VERIFICATION REPORT
+
+Include:
+
+- Hardcoded verification dates removed
+- Genuine metadata sources used
+- Unsupported verification claims corrected
+- Homepage and dashboard consistency
+- Remaining unverified information
+
+E. BRANDING REPORT
+
+Include:
+
+- Inconsistent brand references found
+- Visible brand references corrected
+- Translation resources updated
+- Existing assets requiring manual replacement
+- Internal identifiers intentionally preserved
+
+F. TESTING REPORT
+
+Include:
+
+- Total tests executed
+- Passed tests
+- Failed tests
+- Skipped tests
+- Browser tests
+- TypeScript validation
+- Production build result
+- P0 regression results
+- P1 regression results
+- P2 regression results
+
+G. MODIFIED FILES
+
+List all modified and newly created files.
+
+Explain the purpose of every significant modification.
+
+H. RESEARCH SOURCES
+
+Include authoritative sources actually consulted.
+
+Do not list documentation or websites as researched
+unless you genuinely accessed them.
+
+I. REMAINING LIMITATIONS
+
+Identify anything still requiring:
+
+- Manual government data research
+- Administrative review
+- Browser testing
+- Translation review
+- Real-device verification
+- Updated external information
+
+==========================================================
+FINAL ACCEPTANCE CRITERIA
+==========================================================
+
+The repaired SchemeSaathi application should satisfy the
+following requirements:
+
+1. Scholarships are not incorrectly categorised solely
+   because of unrelated keywords.
+
+2. Primary categories, secondary categories and target
+   beneficiaries remain logically distinct.
+
+3. Mobile comparison results are significantly easier
+   to understand and navigate.
+
+4. Critical compatibility warnings remain visible.
+
+5. Detailed comparison information remains accessible.
+
+6. Desktop comparison functionality is preserved.
+
+7. Public navigation prioritises citizen features.
+
+8. Authorised administrative functionality is preserved.
+
+9. No fabricated or hardcoded verification dates remain.
+
+10. Verification claims correspond to actual evidence.
+
+11. Empty source brackets and invalid source labels are
+    eliminated in tested interfaces.
+
+12. Information links and application links remain
+    distinguishable.
+
+13. Public-facing application branding consistently uses
+    SchemeSaathi.
+
+14. English, Hindi and Bengali remain functional.
+
+15. Existing P0 and P1 repairs remain intact.
+
+16. Existing application features remain available.
+
+17. The original government scheme dataset is preserved.
+
+18. No existing user information is lost.
+
+19. The application builds successfully where the
+    environment supports the required dependencies.
+
+20. Every reported improvement is supported by real
+    implementation or explicitly identified as unverified.
+
+Do not prioritise superficial visual changes over functional
+correctness.
+
+Do not hide information to create artificial improvements.
+
+Do not invent data.
+
+Do not manufacture test results.
+
+Do not claim a completely bug-free application.
+
+The objective is to produce a polished, reliable, accessible,
+trustworthy and professionally engineered government
+assistance prototype suitable for an Indian college
+hackathon.
+
+Begin the complete investigation and implementation now.
